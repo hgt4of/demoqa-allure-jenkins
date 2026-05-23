@@ -80,7 +80,6 @@ public class RegistrationRemoteTests {
                     .setHobby("Sports")
                     .setHobby("Reading")
                     .setHobby("Music")
-                    .uploadPicture("avatar.jpg")
                     .setCurrentAddress(address)
                     .setState(state)
                     .setCity(city)

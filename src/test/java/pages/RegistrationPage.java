@@ -93,9 +93,8 @@ public class RegistrationPage {
         return this;
     }
 
-    public RegistrationResultsModal submit() {
-        submitButton.scrollTo().shouldBe(visible).click();
-        return new RegistrationResultsModal();
+    public void submit() {
+        $("#submit").scrollTo().shouldBe(visible).click();
     }
 
     // Радио-баттоны
